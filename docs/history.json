@@ -1,69 +1,5 @@
 [
   {
-    "updated_at": "2026-11-01T20:24:29.118436+00:00",
-    "players": [
-      {
-        "name": "マチュ",
-        "tier": "Master",
-        "lp": 465,
-        "wins": 173,
-        "losses": 151,
-        "winrate": 53.4,
-        "rank": 1
-      },
-      {
-        "name": "leave me alone",
-        "tier": "Master",
-        "lp": 67,
-        "wins": 93,
-        "losses": 88,
-        "winrate": 51.4,
-        "rank": 2
-      },
-      {
-        "name": "Squirt1e",
-        "tier": "Diamond",
-        "lp": 93,
-        "wins": 138,
-        "losses": 136,
-        "winrate": 50.4,
-        "rank": 3
-      }
-    ]
-  },
-  {
-    "updated_at": "2026-11-02T05:10:49.803711+00:00",
-    "players": [
-      {
-        "name": "マチュ",
-        "tier": "Master",
-        "lp": 465,
-        "wins": 173,
-        "losses": 151,
-        "winrate": 53.4,
-        "rank": 1
-      },
-      {
-        "name": "leave me alone",
-        "tier": "Master",
-        "lp": 67,
-        "wins": 93,
-        "losses": 88,
-        "winrate": 51.4,
-        "rank": 2
-      },
-      {
-        "name": "Squirt1e",
-        "tier": "Diamond",
-        "lp": 93,
-        "wins": 138,
-        "losses": 136,
-        "winrate": 50.4,
-        "rank": 3
-      }
-    ]
-  },
-  {
     "updated_at": "2026-11-02T18:03:18.807366+00:00",
     "players": [
       {
@@ -2139,6 +2075,38 @@
         "wins": 98,
         "losses": 95,
         "winrate": 50.8,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "updated_at": "2026-12-02T13:43:32.450750+00:00",
+    "players": [
+      {
+        "name": "マチュ",
+        "tier": "Master",
+        "lp": 522,
+        "wins": 103,
+        "losses": 168,
+        "winrate": 38.0,
+        "rank": 1
+      },
+      {
+        "name": "Squirt1e",
+        "tier": "Diamond",
+        "lp": 93,
+        "wins": 138,
+        "losses": 136,
+        "winrate": 50.4,
+        "rank": 2
+      },
+      {
+        "name": "leave me alone",
+        "tier": "Diamond",
+        "lp": 75,
+        "wins": 50,
+        "losses": 48,
+        "winrate": 51.0,
         "rank": 3
       }
     ]
