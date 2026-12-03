@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:43:32.450750+00:00",
+  "updated_at": "2026-12-03T18:01:20.226946+00:00",
   "players": [
     {
       "name": "マチュ",
@@ -8,9 +8,9 @@
       "tier": "Master",
       "lp": 522,
       "lp_diff": 0,
-      "wins": 103,
+      "wins": 193,
       "losses": 168,
-      "winrate": 38.0,
+      "winrate": 53.5,
       "rank": 1
     },
     {
@@ -30,11 +30,11 @@
       "tag": "2005",
       "url": "https://lol.ps/summoner/leave%20me%20alone%20_2005?region=kr",
       "tier": "Diamond",
-      "lp": 75,
-      "lp_diff": 0,
+      "lp": 25,
+      "lp_diff": -50,
       "wins": 50,
-      "losses": 48,
-      "winrate": 51.0,
+      "losses": 45,
+      "winrate": 52.6,
       "rank": 3
     }
   ]
