@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:44:57.421601+00:00",
+  "updated_at": "2026-12-05T16:58:23.635120+00:00",
   "players": [
     {
       "name": "マチュ",
@@ -8,9 +8,9 @@
       "tier": "Master",
       "lp": 522,
       "lp_diff": 0,
-      "wins": 103,
+      "wins": 193,
       "losses": 168,
-      "winrate": 38.0,
+      "winrate": 53.5,
       "rank": 1
     },
     {
