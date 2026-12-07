@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-07T07:00:49.147430+00:00",
+  "updated_at": "2026-12-07T21:35:57.206634+00:00",
   "players": [
     {
       "name": "マチュ",
       "tag": "KR2",
       "url": "https://lol.ps/summoner/%E3%83%9E%E3%83%81%E3%83%A5%20_KR2?region=kr",
       "tier": "Master",
-      "lp": 522,
-      "lp_diff": 0,
+      "lp": 501,
+      "lp_diff": -21,
       "wins": 103,
-      "losses": 168,
-      "winrate": 38.0,
+      "losses": 169,
+      "winrate": 37.9,
       "rank": 1
     },
     {
@@ -18,11 +18,11 @@
       "tag": "2004",
       "url": "https://lol.ps/summoner/Squirt1e%20_2004?region=kr",
       "tier": "Diamond",
-      "lp": 93,
-      "lp_diff": 58,
-      "wins": 138,
-      "losses": 136,
-      "winrate": 50.4,
+      "lp": 75,
+      "lp_diff": -18,
+      "wins": 150,
+      "losses": 152,
+      "winrate": 49.7,
       "rank": 2
     },
     {
