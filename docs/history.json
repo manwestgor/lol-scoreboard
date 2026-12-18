@@ -1662,5 +1662,37 @@
         "rank": 3
       }
     ]
+  },
+  {
+    "updated_at": "2026-12-18T04:34:26.932784+00:00",
+    "players": [
+      {
+        "name": "マチュ",
+        "tier": "Master",
+        "lp": 453,
+        "wins": 196,
+        "losses": 174,
+        "winrate": 53.0,
+        "rank": 1
+      },
+      {
+        "name": "leave me alone",
+        "tier": "Diamond",
+        "lp": 75,
+        "wins": 98,
+        "losses": 95,
+        "winrate": 50.8,
+        "rank": 2
+      },
+      {
+        "name": "Squirt1e",
+        "tier": "Unranked",
+        "lp": 0,
+        "wins": 0,
+        "losses": 0,
+        "winrate": 0.0,
+        "rank": 3
+      }
+    ]
   }
 ]
