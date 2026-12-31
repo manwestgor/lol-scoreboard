@@ -1,37 +1,5 @@
 [
   {
-    "updated_at": "2026-12-01T15:01:49.051124+00:00",
-    "players": [
-      {
-        "name": "マチュ",
-        "tier": "Master",
-        "lp": 522,
-        "wins": 193,
-        "losses": 168,
-        "winrate": 53.5,
-        "rank": 1
-      },
-      {
-        "name": "Squirt1e",
-        "tier": "Diamond",
-        "lp": 93,
-        "wins": 138,
-        "losses": 136,
-        "winrate": 50.4,
-        "rank": 2
-      },
-      {
-        "name": "leave me alone",
-        "tier": "Diamond",
-        "lp": 75,
-        "wins": 98,
-        "losses": 95,
-        "winrate": 50.8,
-        "rank": 3
-      }
-    ]
-  },
-  {
     "updated_at": "2026-12-02T13:43:32.450750+00:00",
     "players": [
       {
@@ -1992,6 +1960,38 @@
         "lp": 422,
         "wins": 106,
         "losses": 95,
+        "winrate": 52.7,
+        "rank": 1
+      },
+      {
+        "name": "leave me alone",
+        "tier": "Diamond",
+        "lp": 75,
+        "wins": 98,
+        "losses": 95,
+        "winrate": 50.8,
+        "rank": 2
+      },
+      {
+        "name": "Squirt1e",
+        "tier": "Unranked",
+        "lp": 0,
+        "wins": 0,
+        "losses": 0,
+        "winrate": 0.0,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "updated_at": "2026-12-31T16:08:21.551787+00:00",
+    "players": [
+      {
+        "name": "マチュ",
+        "tier": "Master",
+        "lp": 420,
+        "wins": 202,
+        "losses": 181,
         "winrate": 52.7,
         "rank": 1
       },
