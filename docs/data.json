@@ -1,16 +1,16 @@
 {
-  "updated_at": "2027-01-01T05:55:28.609381+00:00",
+  "updated_at": "2027-01-01T16:31:55.352159+00:00",
   "players": [
     {
       "name": "マチュ",
       "tag": "KR2",
       "url": "https://lol.ps/summoner/%E3%83%9E%E3%83%81%E3%83%A5%20_KR2?region=kr",
       "tier": "Master",
-      "lp": 420,
-      "lp_diff": -2,
-      "wins": 202,
-      "losses": 181,
-      "winrate": 52.7,
+      "lp": 437,
+      "lp_diff": 17,
+      "wins": 204,
+      "losses": 182,
+      "winrate": 52.8,
       "rank": 1
     },
     {
